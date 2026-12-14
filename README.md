@@ -11,7 +11,7 @@
 - Jetpack Compose
 - Mapbox
 - Firebase
-### Wall in the VR
+### Hall in the VR
 モーションキャプチャを活用したVRゲーム。
 
 - Unity
